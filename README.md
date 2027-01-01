@@ -1,4 +1,7 @@
+
 # enterprise-mcp-tool-wrapper
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/priyyanxhu-enterprise-mcp-tool-server-sh2s42?v=eecef5b36518bbad876e04657f0f63dd)](https://m8ven.ai/mcp/priyyanxhu-enterprise-mcp-tool-server-sh2s42?s=readme)
 
 A production-grade, typed **Model Context Protocol (MCP)** server (official
 `mcp` Python SDK — `FastMCP` on 1.x, `MCPServer` on 2.x, both supported) that exposes three enterprise data sources —
